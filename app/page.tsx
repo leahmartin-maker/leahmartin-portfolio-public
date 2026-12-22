@@ -56,8 +56,7 @@ export default function Home() {
               
               {/* Social & Contact Links */}
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-4">
-                <a
-                  "https://www.tiktok.com/@leahgrundhauser?_r=1&_t=ZT-9CRoG8eTbiw"
+                <a "https://www.tiktok.com/@leahgrundhauser?_r=1&_t=ZP-9CRsDfoo0h4"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="TikTok Profile"
@@ -109,7 +108,7 @@ export default function Home() {
                 <p className="text-gray-600 mb-4">
                   Location-based experiences showcasing public art with custom markers and detailed galleries.
                 </p>
-                <div className="flex justify-center mt-2">
+       cc         <div className="flex justify-center mt-2">
                   <Link 
                     href="/murals"
                     className="bg-sea-life text-white px-6 py-2 rounded-lg font-semibold hover:bg-sea-life/90 transition-colors shadow-lg"
