@@ -138,7 +138,7 @@ export default function Home() {
               
               {/* Card 3 */}
               <div className="bg-white p-6 rounded-lg shadow-lg border-l-4 border-sea-life flex flex-col h-full text-center">
-                <h4 className="text-xl font-bold text-sea-life mb-3"></h4>
+                <h4 className="text-xl font-bold text-sea-life mb-3"> Digital Art Experiences</h4>
                 <p className="text-gray-600 mb-4">
                   Immersive virtual environments where art and technology merge for unique storytelling.
                 </p>
