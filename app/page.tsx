@@ -139,7 +139,7 @@ export default function Home() {
               
               {/* Card 3 */}
               <div className="bg-white p-6 rounded-lg shadow-lg border-l-4 border-sea-life flex flex-col h-full text-center">
-                <h4 className="text-xl font-bold text-sea-life mb-3">3D Galleries</h4>
+                <h4 className="text-xl font-bold text-sea-life mb-3"></h4>
                 <p className="text-gray-600 mb-4">
                   Immersive virtual environments where art and technology merge for unique storytelling.
                 </p>
@@ -162,14 +162,14 @@ export default function Home() {
               Let's Create Something Together
             </h3>
             <p className="text-lg text-gray-600 mb-6 max-w-2xl mx-auto">
-              Whether you're looking for public art, digital experiences, or both — 
+              Whether you're looking for Fine art, a large scale mural, or digital experience — 
               I'd love to hear about your project.
             </p>
             <Link 
               href="/contact"
               className="inline-block bg-coral text-white px-10 py-4 rounded-lg font-semibold hover:bg-coral/90 transition-colors shadow-lg text-lg"
             >
-              Start a Conversation
+              Get in Touch
             </Link>
           </div>
       </main>
