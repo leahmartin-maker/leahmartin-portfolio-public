@@ -56,7 +56,7 @@ export default function Home() {
               
               {/* Social & Contact Links */}
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-4">
-                <a "https://www.tiktok.com/@leahgrundhauser?_r=1&_t=ZP-9CRsDfoo0h4"
+                <a href="https://www.tiktok.com/@leahgrundhauser?_r=1&_t=ZP-9CRsDfoo0h4"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="TikTok Profile"
