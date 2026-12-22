@@ -44,34 +44,32 @@ export default function Home() {
                 />
               </div>
               <p className="text-2xl text-gray-600 mb-2 font-semibold">
-                Artist • Developer • Conservationist
+                Fine Artist • Muralist • Creator
               </p>
               <p className="text-lg text-[#d89b85] italic mb-6">
-                Where Murals Meet Code
+                Cinematic Realism and AR art projects
               </p>
               <p className="text-lg text-gray-600 leading-relaxed max-w-2xl mb-8">
-                I'm a mural artist turned creative developer, bridging the physical and digital worlds. 
-                I create <span className="text-sea-life font-semibold">interactive experiences</span> for 
-                coastal preservation and community impact — from location-based art maps to 
-                AR murals that come to life.
+                I'm a self taught painter and creator working across massive public murals, narrative fine art collections, and custom digital builds. 
+                It's all about turning <span className="text-sea-life font-semibold">big ideas</span> into physical spaces and visual stories worth experiencing.
               </p>
               
               {/* Social & Contact Links */}
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-4">
                 <a
-                  href="https://github.com/leahmartin-maker"
+                  href="https://www.tiktok.com/leahgrundhauser?_r=1&_t=ZT-9CRmmYte8Sr"
                   target="_blank"
                   rel="noopener noreferrer"
-                  aria-label="GitHub Profile"
+                  aria-label="TikTok Profile"
                   className="bg-coral text-white px-6 py-2 rounded-lg font-semibold border-2 border-coral hover:bg-coral/90 transition-colors shadow-lg inline-flex items-center gap-2 text-lg"
                 >
                   <span className="inline-flex items-center gap-2">
                     <FaGithub size={22} aria-hidden="true" />
-                    GitHub
+                    Tiktok
                   </span>
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/leah-grundhauser-535237398/"
+                  href="https://www.instagram.com/leahmuralartist?lqvp=cmRmMmlqM3FraWlwr"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="LinkedIn Profile"
@@ -79,17 +77,17 @@ export default function Home() {
                 >
                   <span className="inline-flex items-center gap-2">
                     <FaLinkedin size={22} aria-hidden="true" />
-                    LinkedIn
+                    Instagram
                   </span>
                 </a>
                 <a
-                  href="/contact"
+                  href="https://www.facebook.com/share/1EXfXWkasK/"
                   aria-label="Contact Form"
                   className="bg-coral text-white px-6 py-2 rounded-lg font-semibold border-2 border-coral hover:bg-coral/90 transition-colors shadow-lg inline-flex items-center gap-2 text-lg"
                 >
                   <span className="inline-flex items-center gap-2">
                     <MdEmail size={22} aria-hidden="true" />
-                    Get In Touch
+                    Facebook
                   </span>
                 </a>
               </div>
