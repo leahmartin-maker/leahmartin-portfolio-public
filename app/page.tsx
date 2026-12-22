@@ -47,7 +47,7 @@ export default function Home() {
                 Fine Artist • Muralist • Creator
               </p>
               <p className="text-lg text-[#d89b85] italic mb-6">
-                Cinematic Realism and AR art projects
+                Cinematic Realism and AR projects
               </p>
               <p className="text-lg text-gray-600 leading-relaxed max-w-2xl mb-8">
                 I'm a self taught painter and creator working across massive public murals, narrative fine art collections, and custom digital builds. 
@@ -57,7 +57,7 @@ export default function Home() {
               {/* Social & Contact Links */}
               <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-4">
                 <a
-                  href="https://www.tiktok.com/leahgrundhauser?_r=1&_t=ZT-9CRmmYte8Sr"
+                  "https://www.tiktok.com/@leahgrundhauser?_r=1&_t=ZT-9CRoG8eTbiw"
                   target="_blank"
                   rel="noopener noreferrer"
                   aria-label="TikTok Profile"
@@ -99,7 +99,7 @@ export default function Home() {
         {/* Quick Preview Section */}
         <div className="border-t-2 border-gray-200 pt-16">
             <h3 className="text-3xl font-bold text-center text-gray-600 mb-8">
-              What I Do
+              What Im Doing
             </h3>
             
             <div className="grid md:grid-cols-3 gap-8">
@@ -122,17 +122,17 @@ export default function Home() {
               
               {/* Card 2 */}
               <div className="bg-white p-6 rounded-lg shadow-lg border-l-4 border-coral flex flex-col h-full text-center">
-                <h4 className="text-xl font-bold text-coral mb-3">AR Experiences</h4>
+                <h4 className="text-xl font-bold text-coral mb-3">Fine Art Collections</h4>
                 <p className="text-gray-600 mb-4">
-                  Scan QR codes to bring physical murals to life with animations and live environmental data.
+                  Currated fine art collections capturing unscripted moments, cinematic lighting, and the quiet beauty of everyday life on canvas. 
                 </p>
                 <div className="flex justify-center mt-2">
                   <button
                     className="bg-coral text-white px-6 py-2 rounded-lg font-semibold border-2 border-coral hover:bg-coral/90 transition-colors shadow-lg cursor-not-allowed"
-                    aria-label="AR Experiences Coming Soon"
+                    aria-label="fine art"
                     disabled
                   >
-                    Coming Soon
+                    Explore Collections
                   </button>
                 </div>
               </div>
