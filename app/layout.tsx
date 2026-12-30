@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono, Loved_by_the_King, Just_Another_Hand } from "next/font/google";
 import "./globals.css";
 
@@ -26,9 +26,13 @@ const justAnotherHand = Just_Another_Hand({
   weight: "400",
 });
 
+export const viewport: Viewport = {
+  themeColor: "#141517",
+};
+
 export const metadata: Metadata = {
-  title: "Leah Grundhauser Portfolio",
-  description: "Portfolio website for Leah Grundhauser: Full Stack Developer, Mural Artist, and Community Creator.",
+  title: "Leah Grundhauser | Fine Artist, Muralist, Creator",
+  description: "Fine art collections, public murals across South Texas, and digital & AR builds by Leah Grundhauser.",
   openGraph: {
     title: "Leah Grundhauser Portfolio",
     description: "Portfolio website for Leah Grundhauser: Full Stack Developer, Mural Artist, and Community Creator.",
@@ -52,9 +56,9 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className="bg-charcoal">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} ${lovedByTheKing.variable} ${justAnotherHand.variable} antialiased`}
+        className={`${geistSans.variable} ${geistMono.variable} ${lovedByTheKing.variable} ${justAnotherHand.variable} font-sans antialiased`}
       >
         {children}
       </body>

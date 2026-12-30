@@ -9,6 +9,16 @@
   --color-coral: #f0bba5;         /* Accent - Sunset Coral */
   --color-stucco: #f5f5f5;        /* Background - Weathered Stucco */
   --color-sunset-yellow: #FFD89C; /* New - Sunset Yellow */
+
+  /* Gallery charcoal palette */
+  --color-charcoal: #141517;
+  --color-surface: #1C1E22;
+  --color-line: #2A2D34;
+  --color-ink: #F5F5F5;
+  --color-muted: #A0A4AB;
+
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
   /* Custom Fonts - Mapped from layout.tsx CSS variables */
   /* Variables are set by Next.js font loader in layout.tsx */
   
@@ -312,3 +322,14 @@
     animation: none !important;
   }
 }
+
+@keyframes scroll-cue {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(300%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [class*="animate-[scroll-cue"] { animation: none; }
+}
+
+html { scroll-behavior: smooth; }
