@@ -1,7 +1,7 @@
 // Edit text, links, and image paths here to update the home page.
 // Drop your own files into /public and change the `image` paths below.
 
-export const HERO_IMAGE = '/Collage.png';
+export const HERO_IMAGE = '/collage.jpg';
 
 export const COLLECTIONS = [
   {
