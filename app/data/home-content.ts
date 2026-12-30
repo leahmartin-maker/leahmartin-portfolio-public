@@ -9,7 +9,7 @@ export const COLLECTIONS = [
     meta: '13 pieces · Acrylic on canvas',
     description:
       'A cinematic realism collection capturing unscripted everyday moments — quiet light, ordinary rooms, and the people who move through them.',
-    image: '/placeholder-collection-1.png',
+    image: '/latenight.jpg',
     imageAlt: 'Placeholder for The Subject is Her collection',
     cta: 'View Collection / Prints',
     href: '/contact',
