@@ -12,7 +12,7 @@ export default function Collections() {
           title="Fine Art Collections"
           subtitle="Curated narrative realism collections painted in acrylic."
         />
-        <div className="grid gap-6 md:grid-cols-2 md:gap-8">
+        <div className="flex gap-5 overflow-x-auto snap-x snap-mandatory pb-4 md:grid md grid-cols-2 md:gap-8 md:overflow-visible md:overflow-visible md:pb-0">
           {COLLECTIONS.map((c) => (
             <article key={c.title} className="flex flex-col overflow-hidden rounded-lg border border-line bg-surface">
               <div className="relative aspect-[4/3] w-full overflow-hidden bg-charcoal">
