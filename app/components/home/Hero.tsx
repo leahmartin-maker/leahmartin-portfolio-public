@@ -4,15 +4,15 @@ import { HERO_IMAGE } from '../../data/home-content';
 export default function Hero() {
   return (
     <section aria-label="The Art of Leah Grundhauser" className="relative h-[calc(100svh-4rem)] w-full bg-charcoal">
-      <div className="relative h-full w-full md:p-10 lg:p-14">
+      <div className="relative h-full w-full px-4 pb-24 pt-6 md:px-10 md:pt-10">
         <div className="relative h-full w-full">
           <Image
             src={HERO_IMAGE}
             alt="The Art of Leah Grundhauser — collage of paintings and murals"
             fill
             priority
-            sizes="100vw"
-            className="object-cover md:object-contain"
+            sizes="(min-width: 768px) 60vw, 100vw"
+            className="object-contain"
           />
         </div>
       </div>
