@@ -6,7 +6,7 @@
  * What you're learning here:
  * - React hooks (useState, useEffect)
  * - Fetching JSON data
- * - Working with map libraries (Mapbox)
+ * - Working with map libraries (MapLibre)
  * - Custom markers/icons
  * - Conditional rendering
  * 
@@ -19,13 +19,13 @@
 
 import { useEffect, useRef, useState } from 'react';
 import Image from 'next/image';
-import mapboxgl from 'mapbox-gl';
-import 'mapbox-gl/dist/mapbox-gl.css';
+import maplibregl from 'maplibre-gl';
+import 'maplibre-gl/dist/maplibre-gl.css';
 import Navbar from '../components/Navbar';
 import { createClient } from '@supabase/supabase-js';
 
-// Mapbox access token
-mapboxgl.accessToken = 'pk.eyJ1IjoibGVhaG1hcnRpbi1tYWtlciIsImEiOiJjbWs3OWhtaHYxMnU4M2hwdzhtdjVsbzZsIn0.6v_uxNreMRzVockKLFv80Q';
+// Free, open-source vector tiles from OpenFreeMap (no access token required)
+const MAP_STYLE_URL = 'https://tiles.openfreemap.org/styles/liberty';
 
 // TypeScript type for mural data
 type Mural = {
@@ -38,8 +38,8 @@ type Mural = {
 
 export default function MuralsPage() {
   const mapContainer = useRef<HTMLDivElement>(null);
-  const map = useRef<mapboxgl.Map | null>(null);
-  const markersRef = useRef<mapboxgl.Marker[]>([]);
+  const map = useRef<maplibregl.Map | null>(null);
+  const markersRef = useRef<maplibregl.Marker[]>([]);
   const [murals, setMurals] = useState<Mural[]>([]);
   const [selectedMural, setSelectedMural] = useState<Mural | null>(null);
 
@@ -124,15 +124,20 @@ export default function MuralsPage() {
   useEffect(() => {
     if (!mapContainer.current || map.current) return;
 
-    map.current = new mapboxgl.Map({
+    map.current = new maplibregl.Map({
       container: mapContainer.current,
-      style: 'mapbox://styles/mapbox/streets-v12',
+      style: MAP_STYLE_URL,
       center: [-97.3, 27.7], // Centered on Coastal Bend (between Aransas Pass and Padre Island)
       zoom: 10, // Zoomed out to show entire coastal region
       pitch: 45
     });
 
-    map.current.addControl(new mapboxgl.NavigationControl());
+    map.current.addControl(new maplibregl.NavigationControl());
+
+    return () => {
+      map.current?.remove();
+      map.current = null;
+    };
   }, []);
 
   // Add custom turtle markers when murals are loaded
@@ -144,7 +149,7 @@ export default function MuralsPage() {
     markersRef.current = [];
 
     murals.forEach(mural => {
-      // Create wrapper for the marker (Mapbox positions this)
+      // Create wrapper for the marker (MapLibre positions this)
       const wrapper = document.createElement('div');
       wrapper.style.width = '100px';
       wrapper.style.height = '100px';
@@ -177,7 +182,7 @@ export default function MuralsPage() {
       wrapper.appendChild(el);
 
       // Add marker to map - position the wrapper, not the turtle
-      const marker = new mapboxgl.Marker({ 
+      const marker = new maplibregl.Marker({ 
         element: wrapper,
         anchor: 'center'
       })

@@ -13,8 +13,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 	<link rel="stylesheet" href="style.css">
-  <script src="https://api.mapbox.com/mapbox-gl-js/v3.1.2/mapbox-gl.js"></script>
-  <link href="https://api.mapbox.com/mapbox-gl-js/v3.1.2/mapbox-gl.css" rel="stylesheet">
+  <script src="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.js"></script>
+  <link href="https://unpkg.com/maplibre-gl@5/dist/maplibre-gl.css" rel="stylesheet">
   <script type="importmap">
   {
     "imports": {
@@ -118,24 +118,23 @@ pointer-events: none; z-index: 10; font-family: 'Poppins', sans-serif;">
 </div>
 </main>
 <script>
-  // 1. MAPBOX SETUP
-mapboxgl.accessToken = 'pk.eyJ1IjoibGVhaG1hcnRpbi1tYWtlciIsImEiOiJjbWs3OWhtaHYxMnU4M2hwdzhtdjVsbzZsIn0.6v_uxNreMRzVockKLFv80Q';
-const map = new mapboxgl.Map({
+  // 1. MAPLIBRE SETUP
+const map = new maplibregl.Map({
     container: 'map',
-    style: 'mapbox://styles/mapbox/streets-v12',
+    style: 'https://tiles.openfreemap.org/styles/liberty',
     center: [-97.1494, 27.9102],
     zoom: 12,
     pitch: 45
 });
 
 map.on('load', () => {
-    map.addControl(new mapboxgl.NavigationControl());
+    map.addControl(new maplibregl.NavigationControl());
     console.log("Map is loaded.");
       fetch('murals.json')
         .then(response => response.json())
         .then(data => {
             data.murals.forEach(mural => {
-                const marker = new mapboxgl.Marker({ color: 'red' })
+                const marker = new maplibregl.Marker({ color: 'red' })
                     .setLngLat([mural.longitude, mural.latitude])
                   
                     .addTo(map);
