@@ -108,7 +108,7 @@ export default function Home() {
                 <p className="text-gray-600 mb-4">
                   Location-based experiences showcasing public art with custom markers and detailed galleries.
                 </p>
-       cc         <div className="flex justify-center mt-2">
+            <div className="flex justify-center mt-2">
                   <Link 
                     href="/murals"
                     className="bg-sea-life text-white px-6 py-2 rounded-lg font-semibold hover:bg-sea-life/90 transition-colors shadow-lg"

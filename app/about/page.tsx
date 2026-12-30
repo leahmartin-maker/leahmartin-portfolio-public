@@ -17,10 +17,10 @@ export default function About() {
       <div className="bg-gradient-to-r from-sea-life/70 via-sunset-yellow/30 to-coral/80 py-20 px-8" aria-label="About Leah Hero Section">
         <div className="max-w-4xl mx-auto">
           <h1 className="text-6xl font-bold text-sea-life mb-6 font-[family-name:var(--font-handwriting)]">
-            From Canvas to Code
+            "You can do anything you set your mind to"
           </h1>
           <p className="text-gray-800 text-2xl leading-relaxed">
-            I'm Leah — a self-taught muralist who fell in love with code. 
+            I'm Leah — a self-taught artist, tech t . 
             I paint walls and build the web experiences to showcase them.
           </p>
         </div>
